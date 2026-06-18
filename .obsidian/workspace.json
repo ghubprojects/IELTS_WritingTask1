@@ -1,0 +1,232 @@
+{
+  "main": {
+    "id": "99b0dda92ce83234",
+    "type": "split",
+    "children": [
+      {
+        "id": "58c3e0611b1bb064",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a22bf31c87fd3953",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01 Static charts/Static charts.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Static charts"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0735b11a763e173e",
+    "type": "split",
+    "children": [
+      {
+        "id": "f91286327ebd7155",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "458f3946371bb0a0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d32d3db9869857a9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d29e0c43815101fb",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "5714167a7f5ce816",
+    "type": "split",
+    "children": [
+      {
+        "id": "138d7dc363815a95",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "63ebe1b6a1c1d76c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "01 Static charts/Static charts.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Static charts"
+            }
+          },
+          {
+            "id": "fe093abea4f58d93",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "01 Static charts/Static charts.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Static charts"
+            }
+          },
+          {
+            "id": "10b13b56cd59da3d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9acafaf93e853ec7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "7f10e6d4274cdaab",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "01 Static charts/Static charts.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Static charts"
+            }
+          },
+          {
+            "id": "2070264dec0aa24e",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "a22bf31c87fd3953",
+  "lastOpenFiles": [
+    "00_Index.md",
+    "01 Static charts/Static charts.md",
+    "01 Static charts/Band 9 Samples.md",
+    "Paraphrasing/Synonyms.md",
+    "Paraphrasing/Antonyms.md",
+    "Log/2026-06-19.md",
+    "01 Static Charts/Structure - Outline.md",
+    "01 Static Charts/Vocabulary - Grammar.md",
+    "01 Static Charts/Band 9 Samples.md",
+    "Log",
+    "Paraphrasing/Untitled.md",
+    "Untitled.md",
+    "Paraphrasing",
+    "04 Maps/Vocabulary - Grammar.md",
+    "04 Maps/Structure - Outline.md",
+    "04 Maps/Band 9 Samples.md",
+    "03 Mixed charts/Band 9 Samples.md",
+    "03 Mixed charts/Structure - Outline.md",
+    "03 Mixed charts/Vocabulary - Grammar.md",
+    "04 Maps/files (1).zip",
+    "02 Dynamic charts/Vocabulary - Grammar.md",
+    "02 Dynamic charts/Structure - Outline.md",
+    "02 Dynamic charts/Band 9 Samples.md",
+    "03 Mixed Charts/files (1).zip",
+    "02 Dynamic Charts/files (1).zip",
+    "Cau truc va dan y.md",
+    "03 Mixed charts",
+    "05 Process diagrams",
+    "04 Maps",
+    "02 Dynamic charts",
+    "01 Static Charts/Untitled",
+    "create a link.md"
+  ]
+}
